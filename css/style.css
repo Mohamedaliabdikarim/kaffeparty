@@ -1,0 +1,100 @@
+/* ===== Kaffeparty – enhetligt färgtema ===== */
+:root {
+  --kaffe-mork: #3e2723;
+  --kaffe: #6f4e37;
+  --kaffe-ljus: #a47551;
+  --gradde: #f6f1ea;
+  --choklad: #2b1b16;
+  --accent: #c8a27c;
+}
+
+body {
+  font-family: "Segoe UI", system-ui, sans-serif;
+  color: var(--kaffe-mork);
+  background-color: var(--gradde);
+}
+
+/* Header */
+.site-header {
+  background-color: var(--kaffe-mork);
+  color: var(--gradde);
+}
+.site-header .logo {
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+.site-header .logo span {
+  color: var(--accent);
+}
+
+/* Navbar */
+.navbar-kaffe {
+  background-color: var(--kaffe);
+}
+.navbar-kaffe .nav-link,
+.navbar-kaffe .navbar-brand {
+  color: var(--gradde);
+}
+.navbar-kaffe .nav-link:hover,
+.navbar-kaffe .nav-link.active {
+  color: var(--accent);
+}
+
+/* Hero */
+.hero {
+  background:
+    linear-gradient(rgba(43, 27, 22, 0.6), rgba(43, 27, 22, 0.6)),
+    url("https://picsum.photos/id/431/1600/600") center/cover no-repeat;
+  color: #fff;
+  padding: 6rem 1rem;
+}
+
+/* Sektioner / kort */
+.section-card {
+  background-color: #fff;
+  border: none;
+  border-radius: 1rem;
+  box-shadow: 0 4px 14px rgba(62, 39, 35, 0.08);
+  height: 100%;
+}
+.section-card img {
+  border-top-left-radius: 1rem;
+  border-top-right-radius: 1rem;
+  object-fit: cover;
+  height: 220px;
+}
+
+.text-kaffe { color: var(--kaffe); }
+.bg-gradde { background-color: var(--gradde); }
+
+.btn-kaffe {
+  background-color: var(--kaffe);
+  border-color: var(--kaffe);
+  color: var(--gradde);
+}
+.btn-kaffe:hover {
+  background-color: var(--kaffe-mork);
+  color: #fff;
+}
+
+.price-tag {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--kaffe);
+}
+
+/* Kontaktkort */
+.contact-card img {
+  width: 140px;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 4px solid var(--accent);
+}
+
+/* Footer */
+.site-footer {
+  background-color: var(--choklad);
+  color: var(--gradde);
+}
+.site-footer a { color: var(--accent); text-decoration: none; }
